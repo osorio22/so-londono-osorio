@@ -1,0 +1,10 @@
+[Unit]
+Description=Temporizador diario de respaldos
+
+[Timer]
+OnCalendar=daily
+Persistent=true
+Unit=respaldo.service
+
+[Install]
+WantedBy=timers.target

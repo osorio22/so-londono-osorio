@@ -1,0 +1,7 @@
+[Unit]
+Description=Respaldo automatico del proyecto
+
+[Service]
+Type=oneshot
+User=root
+ExecStart=/usr/local/sbin/respaldo.sh
