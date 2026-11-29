@@ -1,0 +1,37 @@
+[Unit]
+Description=Servicio web de estado del servidor
+After=network.target
+
+[Service]
+Type=simple
+User=estado
+Group=estado
+WorkingDirectory=/opt/estado
+ExecStart=/usr/bin/python3 -m http.server 8080 --bind 0.0.0.0 --directory /opt/estado
+Restart=on-failure
+RestartSec=3
+
+# Limites de recursos
+MemoryMax=128M
+TasksMax=32
+
+# Seguridad y aislamiento
+NoNewPrivileges=true
+PrivateTmp=true
+PrivateDevices=true
+ProtectSystem=strict
+ProtectHome=true
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictSUIDSGID=true
+LockPersonality=true
+MemoryDenyWriteExecute=true
+RestrictRealtime=true
+CapabilityBoundingSet=
+AmbientCapabilities=
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target
