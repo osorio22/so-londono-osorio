@@ -1,0 +1,14 @@
+   524569    332 -rwsr-xr-x   1 root     root       338536 Oct  8 17:31 /usr/lib/openssh/ssh-keysign
+   525682     36 -rwsr-xr--   1 root     messagebus    35112 Oct 25  2022 /usr/lib/dbus-1.0/dbus-daemon-launch-helper
+   525150     60 -rwsr-xr-x   1 root     root          59976 Feb  6  2024 /usr/bin/passwd
+   530451    228 -rwsr-xr-x   1 root     root         232416 Oct  6 14:05 /usr/bin/sudo
+   525116     40 -rwsr-xr-x   1 root     root          40496 Feb  6  2024 /usr/bin/newgrp
+   534816     56 -rwsr-xr-x   1 root     root          55680 Aug 19 17:43 /usr/bin/su
+   535506     36 -rwsr-xr-x   1 root     root          35200 Aug 19 17:43 /usr/bin/umount
+   534273     48 -rwsr-xr-x   1 root     root          47488 Aug 19 17:43 /usr/bin/mount
+   524841     72 -rwsr-xr-x   1 root     root          72712 Feb  6  2024 /usr/bin/chfn
+   524971     72 -rwsr-xr-x   1 root     root          72072 Feb  6  2024 /usr/bin/gpasswd
+   524955     36 -rwsr-xr-x   1 root     root          35200 Mar 23  2022 /usr/bin/fusermount3
+   524847     44 -rwsr-xr-x   1 root     root          44808 Feb  6  2024 /usr/bin/chsh
+   525170     32 -rwsr-xr-x   1 root     root          30872 Sep 11 17:53 /usr/bin/pkexec
+   536155     24 -rwsr-xr-x   1 root     root          22832 Sep 11 17:53 /usr/libexec/polkit-agent-helper-1
